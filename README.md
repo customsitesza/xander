@@ -2,7 +2,7 @@
 
 **Web Developer · Johannesburg, South Africa**
 
-I build fast, lightweight websites for small businesses — hand-coded in plain HTML, CSS, and JavaScript, deployed on Cloudflare’s edge network. No bloated frameworks, no page builders, no unnecessary dependencies.
+I build fast, lightweight websites for small businesses — coded in plain HTML, CSS, and JavaScript, deployed on Cloudflare’s edge network. No bloated frameworks, no page builders, no unnecessary dependencies.
 
 -----
 
@@ -37,7 +37,7 @@ Static-first by default. Backend logic lives in Cloudflare Workers where needed 
 
 ## Approach
 
-- **No frameworks** — every project is hand-coded HTML/CSS/JS. Faster load times, simpler maintenance, full control.
+- **No frameworks** — every project is HTML/CSS/JS. Faster load times, simpler maintenance, full control.
 - **Edge-deployed** — sites run on Cloudflare’s global network, not a single origin server.
 - **Spec redesigns** — I lead with a working redesign concept before any sales conversation. Clients see exactly what they’re getting.
 - **Value-based pricing** — fixed-price deliverables, not hourly billing.
@@ -48,4 +48,4 @@ Static-first by default. Backend logic lives in Cloudflare Workers where needed 
 
 - 🌐 [customsites.co.za](https://customsites.co.za)
 - 🌐 [amplifiedtrades.co.uk](https://amplifiedtrades.co.uk)
-- 📧 [hello@customsites.co.za](mailto:hello@customsites.co.za)
+- 📧 [xander@customsites.co.za](mailto:xander@customsites.co.za)
